@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>ContactUs</title>
+    <style>
+      .top-bar{
+        /* border: 1px solid rgb(168, 165, 162); */
+        box-shadow: 1px 1px 2px gainsboro;
+        padding: 10px;
+        width: 112%;
+        display: flex;
+       /* justify-content: space-around; */
+       margin-left: -73px;
+      }
+
+      .top-left{
+        border: 1px solid white;
+        display: flex;
+        gap: 62px;
+        width: 550pxpx;
+        margin-left: 173px;
+        margin-right: 705px;
+        font-size: medium;
+      }
+       .icons-right{
+        /* border: 1px solid white; */
+        /* background-color: orangered; */
+        /* color: gray; */
+        /* margin-right: 50px; */
+        display: flex;
+        gap: 20px;
+        /* width: 180px; */
+        align-items: center;
+        font-size: large;  
+        }
+        
+      .icons-right a{
+        color: gray;
+      }
+      .icons-right a:hover{
+         color: orangered;
+        }
+
+      .main-header{
+        position: sticky; 
+        top: 0;
+        z-index: 1;
+        width: 100%;
+        width: 110%;
+        box-shadow: 1px 1px 5px rgba(228, 227, 227, 0.99);
+        background-color: white;
+        display: flex;
+      }
+       .main-header nav a{
+        text-decoration: none;
+        color: #000;
+      }
+      
+       .main-header nav a:hover{
+        color: orangered;
+      }
+
+
+      h1{
+        padding-left: 100px;
+        padding-right: 350px;
+        margin-top: 48px;
+        
+      }
+
+      .nav-menu{
+        position: relative;
+        left: 113px;
+        top: 70px;
+        padding: 0px;
+        display: flex;
+        column-gap: 50px;
+        font-size: large;
+        
+      }
+
+
+      .calender-logo{
+        /* align-items: center; */
+        position: relative;
+       top: 59px;
+       left: -30px;
+       width: 19px;
+       height: 17px;
+       padding: 10px;
+       font-size: large;
+       border: 2px solid orangered;
+       border-radius: 28px;
+       background-color: orangered;
+       color: aliceblue;
+      }
+
+      .visit button{
+        width: 190px;
+        height: 36px;
+       position: relative;
+       top: 41px;
+       left: 173px;
+       border-radius: 40px;
+       background-color: black;
+       color: aliceblue;
+      } 
+      .clr a:hover{
+        color: orangered;
+      }
+      .clr a{
+        text-decoration: none;
+        color: white;
+      }
+
+      .heading-bgimage{
+        margin-top: 50px;
+      }
+      .image-text {
+        border: 1px solid gainsboro;
+        background-color: aliceblue;
+        width: 184px;
+        height: 10px;
+        padding: 11px;
+        position: relative;
+        bottom: 201px;
+        left: 619px;
+        font-size: 18px;
+        
+            
+    }
+
+    .image-bold-text{
+        /* background-color: none; */
+        color: aliceblue;
+        width: 326px;
+        height: 36px;
+        padding: 11px;
+        position: relative;
+        bottom: 174px;
+        left: 585px;
+        font-size: 40px;
+        
+    }
+     section{
+        display: flex;
+      }
+    .columns{
+          /* border: 1px solid rgba(220, 220, 220, 0.921); */
+           margin-top: 20px;
+           width: 100%;
+           border: none;
+           background-color: white;
+           /* display: flex; */
+          justify-content: space-around;
+           margin-left: 20px;
+           padding: 10px;
+    }
+
+     .column1{
+      /* border: 1px solid gray; */
+      width: 537px;
+      height: 510px; 
+      margin-top: -10px;
+     
+      
+    }
+    h5{
+      color: orangered;
+    }
+
+    .para-heading{
+   /* border: 1px solid gray; */
+    font: small-caps bold 35px/40px Georgia, serif;
+    width: 345px;
+    height: 23px;
+    margin-top: 25px;
+    }
+   
+    
+  
+   .contact-card{
+      border: none;
+        box-shadow:1px 1px 15px rgb(213, 211, 211);
+        width: 242px;
+        height: 65px;
+        margin-top: 33px;
+        padding: 1px;
+        
+      }
+
+  .email-card{
+        border: none;
+        box-shadow:1px 1px 15px rgb(213, 211, 211);
+        width: 242px;
+        height: 65px;
+        margin-top: -6px;
+        padding: 1px;
+    } 
+
+    img{
+     position: relative;
+     left: -65px;
+     bottom: -12px;
+    }
+
+    .phone-img{
+    position: relative;
+    left: -85px;
+    }
+
+    .email-img{
+    position: relative;
+    left: -85px;
+    bottom: -11px;
+    }
+    .num{
+      position: relative;
+      left: 113px;
+      top: 17px;
+      font-size: medium;
+       
+     
+    } 
+    .lable{
+      position: relative;
+      left: 19px;
+    top: 25px;
+    font-size: medium;
+}
+   aside{
+    border:1px solid whitesmoke;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow:1px 1px 15px rgb(213, 211, 211);
+    padding: 30px;
+    width: 537px;
+    height: 510px; 
+    margin-top: -10px;
+   }     
+  .placeholder{
+    border: none;
+    background-color: whitesmoke;
+    border-radius: 30px;
+    width: 400px;
+    padding: 12px;
+  }
+  button{
+    border-radius:30px ;
+    padding: 12px;
+    width: 173px;
+    margin-top: 20px;
+     background-color: black;
+     color: aliceblue;
+  }
+  .mssge-bttn a{
+    text-decoration: none;
+    color: white;
+  }
+  .mssge-bttn:hover{
+    background-color: orangered;
+  }
+  .google-map{
+    border: none;
+    position: relative;
+    left: 95px;
+    border-radius: 15px;
+    margin-top: 65px;
+    
+  }
+ 
+
+  footer{
+    background-color: black;
+    color: aliceblue;
+     margin-top: 100px;
+     padding: 35px;
+     width:2560px;
+    margin-bottom: -1%;
+    margin-left: -20px;
+  }
+  .footer{
+       margin-left: 390px;
+       font-size: larger;
+  }
+    </style>
+</head>
+<body>
+     <!-- Top Info Bar -->
+   <section class="top-bar">
+    <div class="top-left">
+    <div><i class="fa-solid fa-envelope" style="color: orangered;"></i> info@example.com</div>
+     <div><i class="fa-regular fa-map fa-flip-both" style="color: orangered;"></i> New York, USA</div>
+    </div>
+    <div class="icons-right">
+
+      <a href=""><i class="fa-brands fa-facebook"></i></a>
+      <a href=""><i class="fa-brands fa-square-twitter"></i></a>
+      <a href=""><i class="fa-brands fa-square-linkedin"></i></a>
+      <a href=""><i class="fa-brands fa-square-instagram"></i></a>
+    </section>  
+    </div>
+
+  <!-- Main Header -->
+  <header class="main-header">
+    <h1>VILLA</h1>
+    <nav class="nav-menu">
+      <a href="../VILLA-PROJECT.html/Villa-Home-page.html">Home</a>
+      <a href="../VILLA-PROJECT.html/Properties page 2/Properties.html">Properties</a>
+      <a href="../VILLA-PROJECT.html/index.html">Property Details</a>
+      <a href="C:\Users\HP\OneDrive\Desktop\VILLA-PROJECT.html">Contact Us</a>
+    </nav>
+    <div class="visit button">
+    <button class="clr"><a href="">Schedule a Visit</a></button>
+    </div>
+    <div class="calender-logo">
+     <i class="fa-solid fa-calendar"></i>
+    </div>
+  </header>
+
+  <!--backgroundimage with text-->
+    <div class="heading-bgimage">
+      <img src="../villa project files/page-heading-bg.jpg" alt="image">
+      <div class="image-text">HOME/CONTACT US</div>
+      <div class="image-bold-text">CONTACT US</div>
+    </div>
+
+    <!--2-columns(content and form)-->
+  <section class="columns">
+
+    <div class="column1">
+     <h5>|CONTACT US</h5>
+    <article>
+      <p class="para-heading">Get In Touch With Our Agents</p><br><br>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rem excepturi architecto cumque,  Excepturi, porro! Ab?Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+   </article>
+ 
+  <!---cards--->
+    <section class="contact-card">
+        <a class="num"  href="value">211-325-8965 </a>
+        <p class="lable">phone number</p> 
+     <div class="phone-img">
+        <img src="../villa project files/phone-icon.png" alt="phone-icon">
+      </div> 
+    </section><br><br>  
+
+    <section class="email-card">
+         <a  class="num"  href="value">Info@villa.co</a>
+         <p class="lable">Business Email</p>
+     <div class="email-img">
+        <img src="../villa project files/email-icon.png" alt="email">
+      </div> 
+     </section> 
+    </div>
+     <!--     FORM    -->
+    <aside>
+      <form action="get">
+        <label for="fn">First name</label><br><br>
+        <input class="placeholder"  type="text" name="first name" id="fn" placeholder="your name..."><br><br>
+        <label for="ea">Email Adress</label><br><br>
+        <input class="placeholder"  type="email" name="email" id="ea" placeholder="Your E-mail..."><br><br>
+        <label for="s">Subject</label><br><br>
+        <input class="placeholder" type="text" name="subject" id="s" placeholder="Subject..."><br><br>
+        <label for="m">Message</label><br><br>
+        <textarea class="placeholder" name="Message" id="m" placeholder="Your Message"></textarea><br><br>
+        <button type="button" class="mssge-bttn"><a href="">Send Message</a></button>
+     </form>
+   </aside>
+  </section>
+  <!-- <div class="google-map"> -->
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62150.72464988925!2d77.6306749486328!3d13.198909000000006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1cfe75446265%3A0x296c70e9a129418e!2sKempegowda%20International%20Airport%20Bengaluru!5e0!3m2!1sen!2sin!4v1765828131917!5m2!1sen!2sin" width="88%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="google-map"></iframe>
+  <!-- </div>  -->
+
+  <!--FOOTER-->
+
+  <footer>
+      <div class="footer">Copyright@ 2041 villa agency co.,LTD. All rights reserved.Design:ABDUL SUFIYAN</div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <title>Home</title>
+    <style>
+       
+        footer section{
+            border: 0.5px outset rgb(212, 204, 204) ;
+            color: gray;
+            display: flex;
+            gap: 150px;
+            justify-content: space-around;
+            text-align: center;
+        }
+        .right{
+            display: flex;
+            gap: 20px;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .left{
+            color: gray;
+            font-size: larger;
+            display: flex;
+            gap: 20px;
+            position: relative;
+            top: 25px;
+        }
+        .left:hover{
+            color: orangered;
+        }
+        .position{
+            position: sticky;
+            top: 0%;
+            z-index: 2;
+            width: 1777px;
+        }
+        header{
+            color: black;
+            display: flex;
+            justify-content: space-around;
+            font-size: x-large;
+            font-weight: 50px;
+            background-color: white;
+        }
+        .highlight{
+            color: orangered;
+        }
+        .head{
+            background-color: white;
+            text-decoration-color: black;
+            text-decoration: none;
+            color:black;
+            border: none;
+            align-content: center;
+            display: flex;
+            justify-content: space-between; 
+            font-size: medium;
+            align-items: flex-end;
+            gap: 60px;
+            padding-bottom: 40px;
+        }
+        .head button a{
+            text-decoration: none;
+            color:rgb(7, 7, 7);
+            font-size: medium;   
+        }
+        .head button a:hover{
+            color: orangered;
+        }
+        .schedule-button button a{
+            padding-left: 13px;
+            border-radius: 25px;
+            text-decoration: none;
+            background-color: black;
+            color: white;
+            border: 12px solid black;
+            font-size: medium;
+        }
+        .icon-align{
+            font-size: large;
+            border: 7px solid orangered;
+            border-radius: 50%;
+            position: relative;
+            right:254px ;
+            top:12px;
+        }
+        
+        .image-container{
+            position: relative;
+            text-align: left;
+        }
+        .center-text{
+            position: absolute;
+            top: 20%;
+            left: 25%;
+            
+        }
+        h3{
+            font-size: 30px;
+            background-color: white;
+            width: 220px;
+        }
+        .white-para{
+            font-size: 50px;
+            color: white;
+        }
+        .svg-image{
+            background-color: orangered;
+            border-radius: 60%;
+            position: relative;
+            top: 420px;
+            right: 400px;
+            width: 125px;
+            height: 125px;   
+        }
+        article{
+            border: 1px solid white;
+            padding: 100px;
+            margin: 20px;
+            display: flex;
+            justify-content: space-around;
+        }
+        article aside{ 
+            height: 30%;
+            width: 30%;
+        }
+        .logo-align{
+            padding: 10px;
+            display: flex;
+            justify-content: space-evenly;
+            height: 550px;
+            width: 450px;
+            position: relative;
+            top: 15%;
+            left: 10px;
+        }
+        .fuu-1{
+            width: 300px;
+            height: 400px;
+            border: 1px solid gray;
+            box-shadow: 2px 2px 2px 2px  grey ;
+        }
+        .increasing-font{
+            position: relative;
+            right: 50px;
+            bottom: 10px;
+        }
+        .card-1{
+            /* height: 25%;
+            width: 30%; */
+            display: flex;
+            align-items:center;
+            justify-content: space-around;
+        }
+        .card-2{
+           display: flex;
+           align-items: center;
+           justify-content: space-around;
+
+        }
+        .card-3{
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+        .card-4{
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+        /* Style the buttons that are used to open and close the accordion panel */
+.accordion {
+  background-color: #eee;
+  color: rgb(12, 13, 13);
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  text-align: left;
+  border: none;
+  outline: none;
+  transition: 0.4s;
+}
+
+/* Add a background color to the button if it is clicked on (add the .active class with JS), and when you move the mouse over it (hover) */
+.active, .accordion:hover {
+  background-color: white;
+  color: orangered;
+}
+
+/* Style the accordion panel. Note: hidden by default */
+.panel {
+  padding: 0 18px;
+  background-color: white;
+}
+.video-centre{
+    height: 50px;
+    position: relative;
+    bottom: 450px;
+    left: 10px;
+    text-align: center;
+}
+.cards-3 {
+      padding: 50px 20px 50px 10px;
+      display: flex;
+      justify-content: space-evenly;
+      
+      position: relative;
+      top: 200px;
+}
+.header-2{
+    height: 200px;
+    width: 1400px;
+    padding: 10px 40px;
+    position: relative;
+    top: 250px;
+    display: flex;
+    justify-content: space-evenly;
+    flex: 3;
+    box-sizing: content-box;
+    text-align: justify;
+    gap: 300px;
+}
+.header-r{
+        text-align: top;
+        position: relative;
+        top:170px;
+        width: 700px;
+        height: 150px;
+}
+.large-button{
+    height: 40px;
+    width: 150px;
+    color: white;
+    background-color: black;
+}
+.large-button:hover{
+    background-color: orangered;
+    color: white;
+}
+.container-3{
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+    justify-items: center;
+    position: relative;
+    top: 300px;
+}
+.container-card-1 div p{
+    text-decoration: none;
+    color: gray;
+}
+.container-card-1 div h4{
+    text-decoration: none;
+    font-size: large;
+}
+.container-card-1{
+    padding: 30px;
+    margin: 10px;
+     height: 50px;
+    width: 350px;
+    
+}
+.cont-1{
+    height: 50px;
+    width: 300px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.cont-2{
+    height: 50px;
+    width: 300px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.cont-3{
+    height: 50px;
+    width: 300px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.cont-4{
+    height: 50px;
+    width: 300px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.cont-5{
+    height: 50px;
+    width: 300px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.para-mod{
+    height: 500px;
+    width: 400px;
+}
+.para-mod p{
+    text-decoration: none;
+    color: gray;
+    font-size: large;
+}
+.para-mod button{
+    background-color: black;
+    height: 30px;
+    width: 150px;  
+    border-radius:25px ;
+    position: relative;
+    left: 20px;
+}
+.para-mod button a{
+    text-decoration: none;
+    color: white;
+}
+.para-mod i{
+    color: white;
+    font-weight: 150;
+    border: 7px solid orangered;
+    background-color: orangered;
+    font-size: larger;
+    border-radius: 25px;
+    position: relative;
+    right: 146px;
+    top: 3px;
+}
+.page-header{
+    height: 150px;
+    width: 600px;
+    text-align: center;
+    position: relative;
+    top: 200px;
+    left: 400px;
+}
+.grid-layout{
+    display: grid;
+    padding: 20px;
+    grid-template-columns: repeat(3,1fr);
+    position: relative;
+    top: 300px;
+}
+.grid-layout div img{
+    border-radius: 10px;
+}
+.flex{
+    display: flex;
+    justify-content: space-around;
+    align-items: baseline;
+    padding-right: 240px;
+    gap: 100px; 
+}
+.flex h4{
+    color: orangered;
+    font-size: 25px;
+}
+.flex p{
+    font-weight: bold;
+    background-color: peachpuff;
+    width: 110px;
+    height: 30px;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 15px; 
+}
+.flex-align{
+    height: 200px;
+    width: 200px;
+    display: grid;
+    gap: 0px 10px;
+    justify-items: flex-start;
+    grid-template-columns: repeat(4,minmax(75px,1fr));
+    grid-template-rows:40px 40px 40px;
+    align-items: center;   
+}
+.flex-align h3{
+    font-size: medium;
+}
+.flex-align p{
+    color: gray;
+}
+.black-clr-bttn{
+    font-size: medium;
+    font-weight: 50;
+    background-color:black;
+    columns: black;
+    border-radius: 20px;
+    position: relative;
+    bottom: 70px;
+    left: 90px;
+    width: 160px;
+    height: 30px;
+
+}
+.black-clr-bttn:hover{
+            background-color: orangered;
+}
+.black-clr-bttn a{
+    color: white;
+    text-decoration: none;
+}
+.bg-adjust{
+    position: relative;
+    top: 350px;
+}
+.bg-adjust img{
+    width: 1500px;
+}
+.bg-text{
+    position: relative;
+    bottom: 140px;
+    text-align: center;
+    justify-items: center;
+}
+.bg-text p{
+    width: 350px;
+    font-size: 35px;
+    color: white;
+    font-weight: bolder;
+}
+.map-flex{
+    display: flex;
+    justify-content: space-evenly;
+}
+.map-adjust{
+    position: relative;
+    bottom: 10px;
+
+
+}
+.map-adjust iframe{
+    border-radius: 15px;
+    width: 800px;
+}
+.incresing-header{
+    font-size: medium;    
+}
+.aside{
+    border: 1px solid gray;
+    background-color: rgba(255, 255, 255, 0.975);
+    border-radius: 10px;
+    /* box-shadow: 1px 1px 15px rgb(220, 219, 219); */
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    padding: 30px;
+    width: 450px;
+    height: 510px;
+    margin-top: -10px;
+    position: relative;  
+}
+.increase-width{
+    padding: 12px;
+    border-radius: 30px;
+    border: none;
+    background-color: whitesmoke;
+    width: 400px;
+    position: relative;
+}
+.aside button{
+    height: 30px;
+    width: 150px;
+    background-color: black;
+    border-radius: 25px;
+    position: relative;
+    left: 6px;
+    top: 10px;
+}
+.aside button a{
+    text-decoration: none;
+    color: white;
+
+}
+.details-cards{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-right: 300px;
+
+}
+.details-info{
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px; 
+    border-radius: 20px;
+    display: flex;
+    justify-content: flex-end;
+    text-align: center;
+    align-items: center;
+    width: 280px;
+    height: 80px;
+    position: relative;
+    right: 150px;
+    bottom: 100px;
+}
+.increase-iconsize{
+    font-size: 80px;
+}
+.alter-fonts h3{
+    font-size: 20px;
+}
+.alter-fonts p{
+    color: gray;
+}
+.black-footer{
+    height: 70px;
+    font-size: 15px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    align-content: center;
+    
+}
+
+
+
+    </style>
+</head>
+<body>
+    <footer>
+        <section>
+            <div class="right">
+        <i class="fa-solid fa-envelope" style="color: orangered;"></i>
+        <p>info@company.com</p>
+        <i class="fa-solid fa-map-location-dot" style="color: orangered;"></i>
+        <p>Sunny isles Beach,FL 33160</p>
+        </div>
+        <div class="left">
+        <a href=""><i class="fa-brands fa-facebook"></i></a>
+        <a href=""><i class="fa-brands fa-square-twitter"></i></a>
+        <a href=""><i class="fa-brands fa-square-linkedin"></i></a>
+        <a href=""><i class="fa-brands fa-square-instagram"></i></a>
+        </div>
+        </section>
+    </footer>
+    <div class="position">
+    <header>
+        <h2>VILLA</h2>
+        <nav class="head">
+         <button style="border: none;background-color: white;"><a href="../VILLA-PROJECT.html/Villa-Home-page.html">Home</a></button>
+         <button style="border: none;background-color: white;"><a href="../VILLA-PROJECT.html/Properties page 2/Properties.html">Properties</a></button>
+         <button style="border: none;background-color: white;"><a href="../VILLA-PROJECT.html/index.html">Property Details</a></button>
+         <button style="border: none;background-color: white;"><a href="../VILLA-PROJECT.html/ContactUs-villa-page (1).html">Contact Us</a></button>
+         <nav class="schedule-button">
+         <button style="border: none;width: 180px;background-color: white;"><a href="">Schedule a visit</a></button>
+         </nav>
+         <nav class="icon-align"><i class="fa-solid fa-calendar" style="background-color: orangered;color: white;font-size:larger;border: 7px solid orangered;border-radius: 25px;"></i></nav>
+
+    </div>
+    </header>
+    <!-- //body image// -->
+        <div class="image-container">
+        <img src="../../Desktop/villa project files/banner-01.jpg" alt="image" width="100%">
+        <div class="center-text">
+        <h3>Toronto,<span class="highlight">Canada</span></h3>
+        <p class="white-para">
+            HURRY! <br>
+            GET THE BEST <br>
+            VILLA FOR YOU
+        </p>   
+        </div>
+        </div>
+        <main>
+            <article >
+            <img width="30%" height="90%" src="..//villa project files/images/featured.jpg" alt="image"><br>
+            <!-- /below the image/ -->
+            <img class="svg-image" src="../villa project files/featured-icon.png" alt="logo">
+            <aside class="increasing-font">
+
+            <h6 style="font-size: medium; color: orangered;" >|FEATURED</h6>
+            <button class="accordion">Best Usefull links?</button>
+            <div class="panel">
+            <p>Get the best villa website template in HTML CSS and Bootstrap for your business.XYZ provides you them best service in the world.Please tell your friends about it.</p>
+            </div>
+
+            <button class="accordion">How does this work?</button>
+            <div class="panel">
+            <p>Lorem ipsum...</p>
+            </div>
+
+            <button class="accordion">Why is Villa Agency the best?</button>
+            <div class="panel">
+            <p>Lorem ipsum...</p>
+            </div>
+            </aside>
+            <aside class="logo-align">
+                
+                <div class="fuu-1">
+                    <div class="card-1">
+                        <div>
+                        <img src="../villa project files/info-icon-01.png" alt="logo" width="">
+                        </div>
+                        <div>
+                        <h4>250 m2</h4>
+                        <p>Total Flat Space</p>
+                        </div>
+                    </div>
+                    <div class="card-2">
+                        <div>
+                        <img src="../villa project files/info-icon-02.png" alt="logo" width="">
+                        </div>
+                        <div>
+                        <h4>Contract</h4>
+                        <p>Contract Ready</p>
+                        </div>
+                    </div>
+                    <div class="card-3">
+                        <div>
+                        <img src="../villa project files/info-icon-03.png" alt="logo" width="">
+                        </div>
+                        <div>
+                        <h4>Payment</h4>
+                        <p>Payment Process</p>
+                        </div>
+                    </div>
+                    <div class="card-4">
+                        <div>
+                        <img src="../villa project files/info-icon-04.png" alt="logo" width="">
+                        </div>
+                        <div>
+                        <h4>Safety</h4>
+                        <p>24/7 Under Control</p>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </article>
+    </main>
+    <main>
+
+    </main>
+     <div>
+        <img src="../villa project files/video-bg.jpg" alt="image">
+     </div>
+     <div class="video-centre">
+        <h4 style="font-size: 15px; color: red;">|VIDEO VIEW</h4>
+        <p style="font-size: xxx-large; color: white; ">Get Closer View & Different Feeling</p>
+        <img style="border-radius: 20px;" src="../villa project files/video-frame.jpg" alt="video">
+     </div>
+     <div class="icon-center">
+        <i class="fa-solid fa-circle-play" style="color: white; position: relative; left: 750px;bottom: 100px;
+        border-radius:30px ;font-size: x-large;box-shadow: rgba(253, 82, 3, 0.991) 0px 1px 4px, rgba(239, 86, 4, 0.904) 0px 0px 0px 3px;background-color: orangered;"></i>
+     </div>
+     <div class="cards-3">
+        <nav style="background-color: peachpuff; height: 75px;width: 200px;border-radius:10px ; display: flex;justify-content: space-evenly;align-items: center; ;">
+            <h4 style="color: orangered;font-size: xx-large;">34</h4>
+            <p style="font-size: x-large;position: relative;left: 20px;">Buildings Finished Now</p>
+            <i class="fa-solid fa-circle" style="color: orangered;font-size: xx-large; position: relative;bottom: 35px;left: 13px;"></i>
+        </nav>
+        <nav style="background-color:peachpuff; height: 75px;width: 200px;border-radius:10px ; display: flex;align-items: center;">
+            <h4 style="color: orangered;font-size: xx-large;">12</h4>
+            <p style="font-size: x-large;position: relative;left: 20px;">Years Experience</p>
+            <i class="fa-solid fa-circle" style="color: orangered;font-size: xx-large; position: relative;bottom: 35px;left: 13px;"></i>
+        </nav>
+        <nav  style="background-color: peachpuff; height: 75px;width: 200px;border-radius:10px ; display: flex;align-items: center;" >
+            <h4 style="color: orangered;font-size: xx-large;">24</h4>
+            <p style="font-size: x-large;position: relative;left: 20px;">Awwards won 2023</p>
+            <i class="fa-solid fa-circle" style="color: orangered;font-size: xx-large; position: relative;bottom: 35px;left: 13px;"></i>
+        </nav><br><br>
+     </div><br><br>
+     <main>
+        <section class="header-2">
+            <div>
+                <h4 style="color: orangered;">|BEST DEALS</h4>
+                <p style="font-size: xxx-large;font-weight: bold;">Find Your Best Deal Right Now!</p>
+            </div>
+            <div class="header-r">
+                <button class="large-button">Appartment</button>
+                <button class="large-button">Villa House</button>
+                <button class="large-button">Penthouse</button>
+            </div>
+        </section>
+
+     </main>    
+</body>
+<body>
+    <!-- container -->
+     <section class="container-3">
+        <div class="container-card-1" style="border: 1px solid gray;height: 280px;width:250px ;padding-right: 100px; box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;">
+            <div class="cont-1">
+            <p>Total Flat Space</p>
+            <h4>185 m2</h4>
+            </div>
+            <div class="cont-2">
+            <p>Floor number</p>
+            <h4>26th</h4>
+            </div>
+            <div class="cont-3">
+            <p>Number of rooms</p>
+            <h4>4</h4>
+            </div>
+            <div class="cont-4">
+            <p>Parking Available</p>
+            <h4>Yes</h4>
+            </div>
+            <div class="cont-5">
+            <p>Payment Process</p>
+            <h4>Bank</h4>
+            </div>
+        </div>
+        <div class="image-mod">
+            <img style="width: 500px;height: 400px ;" src="../villa project files/property-05.jpg" alt="image">
+        </div>
+        <div class="para-mod">
+            <h2>Extra Info About Property</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus ipsam, suscipit similique accusantium blanditiis facere. Esse numquam saepe aliquid culpa, facere dignissimos, facilis doloremque excepturi similique natus obcaecati nobis veniam.</p><br>
+            <p>When you need best websites,you can simply type XYZ in any search engine website.In addition,you can type XYZ Portfolio,XYZ One Page Layouts,etc.</p>
+            <button><a href="">Schedule a visit</a></button>
+            <i class="fa-regular fa-calendar"></i>
+
+        </div>
+     </section><br><br><br>
+    <!-- ------------------------------grid property layout-------------------------------------- -->
+     <div class="page-header">
+        <h4 style="color: orangered;">|PROPERTIES</h4>
+        <p style="font-weight: bolder;font-size: xxx-large;">We Provide The Best Property You Like</p>
+     </div>
+     <main>
+     <section class="grid-layout">
+        <div>
+            <img src="../villa project files/property-01.jpg" alt="image">
+            <div class="flex">
+            <p>Luxury Villa</p>
+            <h4>$2.264.000</h4>
+            </div>
+            <h2>18 New Street Miami,OR 97219</h2>
+            <div class="flex-align">
+            <p>Bedrooms:</p>
+            <h3>8</h3>
+            <p>Bathrooms:</p>
+            <h3>8</h3>
+            <p>Area:</p>
+            <h3>543m2</h3>
+            <p>Floor:</p>
+            <h3>3</h3>
+            <p>Parking:</p>
+            <h3>6 Spots</h3>
+            </div> 
+            <button class="black-clr-bttn"><a href="">Schedule a visit</a></button>
+        </div>
+        <div>
+                    <img src="../villa project files/property-02.jpg" alt="image">
+            <div class="flex">
+            <p>Luxury Villa</p>
+            <h4>$1.180.000</h4>
+            </div>
+            <h2>54 Mid Street Florida,OR 27001</h2>
+            <div class="flex-align">
+            <p>Bedrooms:</p>
+            <h3>6</h3>
+            <p>Bathrooms:</p>
+            <h3>5</h3>
+            <p>Area:</p>
+            <h3>450m2</h3>
+            <p>Floor:</p>
+            <h3>3</h3>
+            <p>Parking:</p>
+            <h3>8 Spots</h3>
+            </div>
+            <button class="black-clr-bttn"><a href="">Schedule a visit</a></button>
+        </div>
+        <div>
+                    <img src="../villa project files/property-03.jpg" alt="image">
+            <div class="flex">
+            <p>Luxury Villa</p>
+            <h4>$1.460.000</h4>
+            </div>
+            <h2>26 Old Street Miami,OR 38540</h2>
+            <div class="flex-align">
+            <p>Bedrooms:</p>
+            <h3>5</h3>
+            <p>Bathrooms:</p>
+            <h3>4</h3>
+            <p>Area:</p>
+            <h3>225m2</h3>
+            <p>Floor:</p>
+            <h3>3</h3>
+            <p>Parking:</p>
+            <h3>10 Spots</h3>
+            </div>
+            <button class="black-clr-bttn"><a href="">Schedule a visit</a></button>
+        </div>
+        <div>
+                    <img src="../villa project files/property-04.jpg" alt="image">
+            <div class="flex">
+            <p>Appartment</p>
+            <h4>$584.500</h4>
+            </div>
+            <h2>12 New Street Miami,OR 12650</h2>
+            <div class="flex-align">
+            <p>Bedrooms:</p>
+            <h3>4</h3>
+            <p>Bathrooms:</p>
+            <h3>3</h3>
+            <p>Area:</p>
+            <h3>125m2</h3>
+            <p>Floor:</p>
+            <h3>25th</h3>
+            <p>Parking:</p>
+            <h3>2 Cars</h3>
+            </div>
+            <button class="black-clr-bttn"><a href="">Schedule a visit</a></button>
+        </div>
+                <div>
+                    <img src="../villa project files/property-05.jpg" alt="image">
+            <div class="flex">
+            <p>Penthouse</p>
+            <h4>$925.600</h4>
+            </div>
+            <h2>34 Beach Street Miami,OR 42680</h2>
+            <div class="flex-align">
+            <p>Bedrooms:</p>
+            <h3>4</h3>
+            <p>Bathrooms:</p>
+            <h3>4</h3>
+            <p>Area:</p>
+            <h3>180m2</h3>
+            <p>Floor:</p>
+            <h3>38th</h3>
+            <p>Parking:</p>
+            <h3>2 Cars</h3>
+            </div>
+            <button class="black-clr-bttn"><a href="">Schedule a visit</a></button>
+        </div>
+        <div>
+                    <img src="../villa project files/property-06.jpg" alt="image">
+            <div class="flex">
+            <p>Modern Condo</p>
+            <h4>$450.000</h4>
+            </div>
+            <h2>22 New Street Portland,OR 16540</h2>
+            <div class="flex-align">
+            <p>Bedrooms:</p>
+            <h3>3</h3>
+            <p>Bathrooms:</p>
+            <h3>2</h3>
+            <p>Area:</p>
+            <h3>165m2</h3>
+            <p>Floor:</p>
+            <h3>26th</h3>
+            <p>Parking:</p>
+            <h3>3 Cars</h3>
+            </div>
+            <button class="black-clr-bttn"><a href="">Schedule a visit</a></button>
+        </div>
+     </section>
+     </main>
+     <main>
+        <div class="bg-adjust">
+            <img src="../villa project files/contact-bg.jpg" alt="image">
+        </div>
+        <div class="bg-text">
+            <h5 style="color: orangered;font-weight: bold;font-size: large;">|CONTACT US</h3>
+            <p>Get In Touch With Our Agents</p>
+        </div>
+        <section class="map-flex">
+        <div class="map-adjust">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.5800316629875!2d77.60854627476095!3d12.934691987377258!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae144d859731bb%3A0x7be523c4ee2a1b09!2sNexus%20Mall%20Koramangala!5e0!3m2!1sen!2sin!4v1766014925280!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="aside">
+            <h5 class="incresing-header">Full Name</h5>
+            <input class="increase-width" type="text" name="Your Name" placeholder="Your Name...">
+            <h5 class="incresing-header">Email Address</h5>
+            <input class="increase-width" type="email" name="email" placeholder="Your E-mail...">
+            <h5 class="incresing-header">Subject</h5>
+            <input class="increase-width" type="text" name="Subject" placeholder="Subject...">
+            <h5 class="incresing-header">Message</h5>
+            <textarea class="increase-width" type="text" name="Message" placeholder=" Your Message"></textarea><br><br>
+            <button><a href="">Send Message</a></button>
+        </div>
+        </section>
+        <main class="details-cards">
+        <section class="details-info">
+            <div class="increase-iconsize">
+            <img src="../villa project files/phone-icon.png" alt="logo">
+            </div>
+            <div class="alter-fonts">
+                <h3>010-020-0340</h3>
+                <p>Phone Number</p>
+            </div>
+        </section>
+        <section class="details-info">
+            <div class="increase-iconsize">
+                <img src="../villa project files/email-icon.png" alt="logo">
+            </div>
+            <div class="alter-fonts">
+                <h3>info@villa.co</h3>
+                <p>Business Email</p>
+            </div>
+        </section>
+        </main>
+        <div class="black-footer">
+            <p>Copyright @ 2048 Villa Agency Co.,All rights reserved.Design:ABDUL SUFIYAN</p>
+        </div>
+     </main>
+</body>
+</html>

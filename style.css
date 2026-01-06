@@ -1,0 +1,473 @@
+ .top-bar{
+        /* border: 1px solid rgb(168, 165, 162); */
+        box-shadow: 1px 1px 2px gainsboro;
+        padding: 10px;
+        width: 112%;
+        display: flex;
+       /* justify-content: space-around; */
+       margin-left: -73px;
+      }
+
+      .top-left{
+        border: 1px solid white;
+        display: flex;
+        gap: 62px;
+        width: 550pxpx;
+        margin-left: 173px;
+        margin-right: 705px;
+        font-size: medium;
+      }
+       .icons-right{
+        border: none;
+        /* border: 1px solid white; */
+        /* background-color: orangered; */
+        /* color: gray; */
+        /* margin-right: 50px; */
+        display: flex;
+        gap: 20px;
+        /* width: 180px; */
+        align-items: center;
+        font-size: large; 
+        }
+        .blinking :hover{
+          color: orangered;
+        }
+      .icons-right a{
+        color: gray;
+      }
+      .icons-right a:hover{
+         color: orangered;
+      }
+
+      .main-header{
+        position: sticky; 
+        top: 0;
+        z-index: 1;
+        width: 100%;
+        width: 110%;
+        box-shadow: 1px 1px 5px rgba(228, 227, 227, 0.99);
+         display: flex;
+         background-color: white;
+      }
+      .main-header nav a{
+        text-decoration: none;
+        color: black;
+      }
+      
+      .main-header nav a:hover{
+        color: orangered;
+      }
+
+      h1{
+        padding-left: 100px;
+        padding-right: 350px;
+        margin-top: 48px;
+        
+      }
+
+      .nav-menu{
+        position: relative;
+        left: 113px;
+        top: 70px;
+        padding: 0px;
+        display: flex;
+        column-gap: 50px;
+        font-size: large;
+        
+      }
+
+
+      .calender-logo{
+        /* align-items: center; */
+        position: relative;
+       top: 59px;
+       left: -30px;
+       width: 19px;
+       height: 17px;
+       padding: 10px;
+       font-size: large;
+       border: 2px solid orangered;
+       border-radius: 28px;
+       background-color: orangered;
+       color: aliceblue;
+      }
+
+      .visit button{
+        width: 190px;
+        height: 36px;
+       position: relative;
+       top: 61px;
+       left: 173px;
+       border-radius: 40px;
+       background-color: black;
+       color: aliceblue;
+      } 
+      .clr-bttn a:hover{
+          color: orangered;
+      }
+      .clr-bttn a{
+        text-decoration: none;
+        color: white;
+      }
+      .heading-bgimage{
+        margin-top: 60px;
+        width: 2560px;
+      }
+      .image-text {
+        border: 1px solid gainsboro;
+        background-color: aliceblue;
+        width: 235px;
+        height: 12px;
+        padding: 11px;
+        position: relative;
+        bottom: 201px;
+        left: 619px;
+        font-size: 18px;
+        
+            
+    }
+
+     .image-bold-text{
+        /* background-color: none; */
+        color: aliceblue;
+        width: 355px;
+        height: 36px;
+        padding: 11px;
+        position: relative;
+        bottom: 174px;
+        left: 585px;
+        font-size: 40px;
+        
+    }
+     .property-column{
+          display: flex;
+     }
+     .property-01{
+     /* border: 1px solid gray; */
+     box-shadow: 1px 1px 8px whitesmoke;
+     /* padding : 68px; */
+     margin-top: -3px;
+     margin-left: 90px;
+     width: 800px;
+    }
+    .property-01 img {
+     width: 800px;
+     height: 500px;
+    }
+     
+    .property-card{
+      box-shadow: 1px 1px 10px rgb(218, 215, 215);
+     border-radius: 20px;
+     padding-left: 30px;
+     margin-left: 220px;
+     width: 250px;
+     height: 520px;
+
+    }
+    
+    .info-icon-1{
+     /* border: 1px solid gray; */
+     height: 78px;
+     width: 200px;
+     padding-top: 27px;
+    }
+    .Detail1{
+     position: relative;
+     left: 87px;
+     bottom: 78px;
+     }
+
+
+     .info-icon-2{
+     /* border: 1px solid gray; */
+     height: 78px;
+     width: 200px;
+     padding-top: 27px;
+    
+    }
+     .Detail2{
+     position: relative;
+     left: 87px;
+     bottom: 78px;
+     }
+
+
+     .info-icon-3{
+     /* border: 1px solid gray; */
+     height: 78px;
+     width: 200px;
+     padding-top: 27px;
+    }
+    .Detail3{
+     position: relative;
+     left: 87px;
+     bottom: 78px;
+     }
+
+
+     .info-icon-4{
+     /* border: 1px solid gray; */
+     height: 78px;
+     width: 200px;
+     padding-top: 27px;
+    }
+    .Detail4{
+     position: relative;
+     left: 87px;
+     bottom: 78px;
+     }
+
+     .paragraph1{
+      /* border: 1px solid gray; */
+     width:800px ;
+     height:200px ;
+     margin-top:35px ;
+     margin-left: 90px;
+     }
+     .paragraph2{
+          /* border: 1px solid gray;  */
+          box-shadow: 1px 1px 5px whitesmoke;
+          border-radius: 15px;
+          width:800px ;
+          height:246px ;
+          margin-top:35px ;
+          margin-left: 90px;
+     }
+     .para1{
+      box-shadow: 1px 1px 2px rgb(237, 234, 234); 
+     /* width:750px ;
+     margin-left: 90px;  */
+      padding: 10px;
+      padding-left: 35px;
+     }
+     
+     .para2{
+     box-shadow: 1px 1px 2px rgb(237, 234, 234); 
+      padding: 10px;
+      padding-left: 35px;
+     }
+     .para3{
+      box-shadow: 1px 1px 2px rgb(237, 234, 234); 
+      padding: 10px;
+      padding-left: 35px;
+     }
+     .para4{
+     box-shadow: 1px 1px 2px rgb(237, 234, 234); 
+      padding: 10px;
+      padding-left: 35px;
+      padding-bottom: 35px;
+      border-radius: 15px;
+     }
+     
+    
+    .main{
+      /* border: 1px solid gray; */
+      margin-top: 100px;
+      padding-top: 1px;
+      box-shadow: 1px 1px 5px rgb(220, 219, 219);
+      padding-bottom: 0px;
+      height: 852px;
+    }
+
+     .column-head{
+      display: flex;
+      /* border: 1px solid gray; */
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-top: 57px;
+      padding: 60px;
+      padding-top: 0px;
+      margin-bottom: -200px;
+     }
+     .column1{
+          /* border: 1px solid gray;  */
+          /* box-shadow: 1px 1px 5px whitesmoke;
+          border-radius: 15px;
+          width:800px ; */
+          height:156px ;
+          /* margin-top:35px ;
+          margin-left: 90px; */
+     }
+     h5{
+      color: orangered;
+    }
+     .para-heading{
+      font: small-caps bold 35px/40px Georgia, serif;
+     width: 345px;
+     height: 23px;
+     }
+
+     .aside-buttons{
+      /* border: 1px solid gray; */
+          width: 580px;
+          height: 55px;
+         padding: 30px;
+         /* padding-top: 25px; */
+         justify-items: center;
+         align-items: center;
+         display: flex;
+         column-gap: 55px;
+         position: relative;
+         top:60px ;
+        
+        
+     }
+     .aside-buttons button{
+      background-color: black;
+      width: 300px;
+      border-radius: 7px;
+      padding: 10px;
+      border: none;
+      font-size: medium;
+     }
+     .aside-buttons button a{
+      text-decoration: none;
+      color: white;
+     }
+
+     .aside-buttons button:hover{
+     /* color: orangered; */
+     background-color: orangered;
+     }
+
+
+    .row{
+      /* border: 1px solid; */
+      height: 500px;
+      display: flex;
+      justify-items: center;
+      align-items: center;
+      column-gap: 80px;
+      padding: 50px;
+      padding-top: 150px;
+    
+    }
+    .room-details{
+      /* border: 1px solid gray; */
+      box-shadow: 1px 1px 5px rgb(218, 216, 216);
+      height: 325px;
+      border-radius: 10px;
+      padding-left: 25px;
+      padding-right: 25px;
+      margin-bottom: 76px;
+      
+      
+    }
+    .d1{
+      /* border: 1px solid gray; */
+      display: flex;
+      column-gap: 28px;
+      align-items: center;
+      width: 200px;
+    }
+    
+    h4{
+      font-size: larger;
+    }
+     
+      .d2{
+      /* border: 1px solid gray; */
+      display: flex;
+      column-gap: 85px;
+      align-items: center;
+      margin-top: -10px;
+      font-size: medium;
+    }
+    
+      .d3{
+      /* border: 1px solid gray; */
+      display: flex;
+      column-gap: 52px;
+      align-items: center;
+      margin-top: -12px;
+      font-size: medium;
+    }
+    
+      .d4{
+      /* border: 1px solid gray; */
+      display: flex;
+      column-gap: 39px;
+      align-items: center;
+      margin-top: -12px;
+    }
+       .d5{
+      /* border: 1px solid gray; */
+      display: flex;
+      column-gap: 28px;
+      align-items: center;
+      margin-top: -12px;
+    }
+   .room img{
+    /* border: 1px solid; */
+    width: 550px;
+    height: 400px;
+    
+   }
+   
+   .room-para{
+    /* border: 1px solid gray; */
+    height: 470px;
+    letter-spacing: 1px;
+    font-size: large;
+
+   }
+
+   .room-visit-button{
+     width: 220px;
+      height: 50px;
+     position: relative;
+    bottom: 170px;
+    left: 1027px;
+    border-radius: 40px;
+    background-color: black;
+    color: aliceblue;
+   }
+   .room-visit-button button{
+    background-color: black;
+    color: white;
+    position: relative;
+    top: 15px;
+    left: 40px;
+    border: none;
+    font-size: large;
+   }
+   .rvb a:hover{
+      color: orangered;
+   }
+   .rvb a{
+    text-decoration: none;
+    color: white;
+   }
+  .room-visit-button-logo{
+     position: relative;
+    bottom: 221px;
+       left: 1013px;
+       width: 19px;
+       height: 20px;
+       padding: 15px;
+       font-size: x-large;
+       border: 2px solid orangered;
+       border-radius: 38px;
+       background-color: orangered;
+       color: aliceblue;
+       
+  }
+  .room-visit-button-logo i{
+   position: relative;
+   right: 6px;
+  }
+
+    
+    footer{
+    background-color: rgb(27, 27, 27);
+    color: aliceblue;
+     margin-top: -108px;
+     padding: 35px;
+     width:2560px;
+    margin-bottom: -1%;
+    margin-left: -20px;
+     }
+     .footer{
+       margin-left: 390px;
+       font-size: larger;
+     }
